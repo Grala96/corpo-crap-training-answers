@@ -39,6 +39,16 @@ git push origin main
 3. Drag and drop your **encrypted** PDF.
 4. Click **Commit changes**.
 
+### Encrypting (Examples)
+
+```bash
+for file in *.pdf; do qpdf --encrypt "password" "password" 256 -- "$file" "encrypted/$file"; done
+```
+
+```bash
+mkdir -p encrypted && qpdf --encrypt "password" "password" 256 -- file.pdf "encrypted/file.pdf"
+```
+
 ---
 
 ## ⚠️ Security & Safety Guidelines
